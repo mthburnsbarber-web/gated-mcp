@@ -1,0 +1,26 @@
+{
+  "name": "gated-mcp",
+  "version": "1.0.0",
+  "description": "A single-file, zero-dependency MCP stdio server kit for Node. Side-effecting tools are off by default and return a dry run instead.",
+  "type": "module",
+  "exports": "./gated-mcp.mjs",
+  "files": [
+    "gated-mcp.mjs"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "stdio",
+    "json-rpc",
+    "agent",
+    "tools",
+    "dry-run"
+  ],
+  "license": "MIT"
+}
