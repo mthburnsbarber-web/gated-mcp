@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mthburnsbarber-web/gated-mcp",
+  "title": "gated-mcp",
+  "description": "Zero-dep Node MCP stdio kit: write tools stay gated off with dry runs by default.",
+  "version": "1.0.0",
+  "websiteUrl": "https://blacklabeltec.com/developers",
+  "repository": {
+    "url": "https://github.com/mthburnsbarber-web/gated-mcp",
+    "source": "github",
+    "id": "1431891752"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "gated-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
