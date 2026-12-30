@@ -1,5 +1,7 @@
 # gated-mcp
 
+[![gated-mcp MCP server](https://glama.ai/mcp/servers/@mthburnsbarber-web/gated-mcp/badge)](https://glama.ai/mcp/servers/@mthburnsbarber-web/gated-mcp)
+
 A single-file MCP stdio server kit for Node 20+. Tools that change things stay off until you turn them on, and until then they answer with a dry run.
 
 ```console
